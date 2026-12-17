@@ -1,0 +1,6 @@
+{
+  "name": "Feliz Navidad Marta",
+  "description": "Tarjeta navideña interactiva con nieve cayendo, luces parpadeantes y música festiva dedicada a Marta.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
